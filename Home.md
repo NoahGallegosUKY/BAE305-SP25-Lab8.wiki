@@ -82,14 +82,21 @@ Figure 6: Include these code lines instead of the (Serial.available() > 0) condi
 Figure 7: Include these code lines as functions at the very end of the sketch. These code lines send the speed as an integer in the end. 
 
 Note: All these code snippets were sourced from the lab manual and since there is no link to an Arduino website that has these code lines, the code will be credited to Dr. Jarro. 
+
 Citation: Jarro, Dr. (2025). Code used to run the MIT App. Retrieved from lab manual 8 (https://uk.instructure.com/courses/2113264/assignments/12044691?module_item_id=27990175. )
 
-10.	This step involves opening the MIT App Inventor again. First, save a copy of the previous app, and in the designer environment, do the following additions: 
+10.	This step involves opening the MIT App Inventor again. First, save a copy of the previous app, and in the designer environment, do the following additions:
+ 
 a.	From connectivity, add the object BluetoothClient that allows us to send data by Bluetooth. 
+
 b.	From the User Interface section, add a ListPicker object which is a button that will let us select the Bluetooth-paired device. 
+
 c.	From the same User Interface section, add a Label object, to show the status of the Bluetooth connection. 
+
 d.	Dowload the file GetApiLevel from Dr. Jarro’s Github Account and import the extension file. This thread explains how to do it (https://community.appinventor.mit.edu/t/how-i-find-getapilevel1/88431. )
+
 e.	From the storage section add a TinyDB object which allows us to save the data . 
+
 11.	 Next, go to the blocks environment and add the blocks shown below, with your own variable names: 
  
 ![image](https://github.com/user-attachments/assets/1b847b50-8f0f-41f0-90fb-cba78038214b)
@@ -116,8 +123,10 @@ Figure 10: Shows the blocks created in step 6 using our specific variable names.
 
 
 Figure 11: Shows our own blocks that were created in step 11 using our variable names. 
+
 Note: Our block does not involve the block that is shown in figure 9. This is because our code was already successful in running using the app shown above in figure 11 and we did not choose to use the variable. There is also a possibility that this portion was to be added but due to time constraints during this lab, we ran out of time trying to add all the things. When we tested the app though, the robot successfully moved in the desired direction.  
 Note: Our block does not involve the block that is shown in figure 9. This is because our code was already successful in running using the app shown above in figure 11 and we did not choose to use the variable. There is also a possibility that this portion was to be added but due to time constraints during this lab, we ran out of time trying to add all the things. When we tested the app though, the robot successfully moved in the desired direction.  
+
 ![image](https://github.com/user-attachments/assets/2fcaed07-ddb7-4e54-8709-2a0186d3a182)
 
  
