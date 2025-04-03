@@ -59,7 +59,7 @@ Figure 2: Shown blocks that need to be added to the blocks of your app. These bl
  
 Figure 3:  schematic for wiring the HC-05 Bluetooth module found from: http://exploreembedded.com/wiki/Setting_up_Bluetooth_HC-05_with_Arduino
 
-9.	Open the Arduino IDE andf open the code that was used in lab 6. Include the lines of code shown below that are sourced from Dr. Jarro’s Github account under the lab-template repositories. The code is also shown below that needs to be added: 
+9.	Open the Arduino IDE and open the code that was used in lab 6. Include the lines of code shown below that are sourced from Dr. Jarro’s Github account under the lab-template repositories. The code is also shown below that needs to be added: 
 
 ![image](https://github.com/user-attachments/assets/d9e13cda-2806-440a-8e03-f85f52215945)
 
