@@ -2,7 +2,7 @@
 # Lab 8: There’s an App for That: App Development
 -	By Noah Gallegos, Kyler Kromer
 -	Submitted: 4/2/25
-## Summary
+## Introduction
 The aim of this lab is to develop a mobile application capable of remotely controlling the SparkFun Robot car built in lab 5 using a Bluetooth communication. Utilizing androids open app development and using the MIT App Inventor 2, we were tasked with making a user-friendly interface that allows us to control the car wirelessly as previously we were unable to.
 Using our previous code from Lab 6, Developing code to enable the connection of Arduino IDE and MIT App Inventor to the RedBoard, we can than perform commands done in Arduino now on the MIT app.
 ## Materials
@@ -35,7 +35,7 @@ Using our previous code from Lab 6, Developing code to enable the connection of 
 ![image](https://github.com/user-attachments/assets/be10bbe5-b6d0-4182-94e1-e465cb2a45dd)
  
 
-Figure 1: Fully put together SparkFun car
+Figure 1: Fully put together SparkFun car.
 
 
 ### Part 2: Develop the App
@@ -50,8 +50,9 @@ Figure 1: Fully put together SparkFun car
 Figure 2: Shown blocks that need to be added to the blocks of your app. These blocks establish the communications after the serial communications button is pressed. In this example shown, “Open_Serial” is the button name, “Serial1” is the name of the connectivity component and “ReadFromArduino” is the clock name. 
 
 7.	Use the block "call serialObject.WriteSerial.data" block along with a regular “text” block to send commands to the RedBoard via serial communication, like using the Arduino IDE Serial Monitor. Then, build the app (Build > Android App (.apk)), install it on your phone using the QR code, connect your phone to the RedBoard with a USB-C to USB-A adapter and Arduino cable, attach the battery pack, and test the remote-control functionality.
+
 ### Part 3 – Wireless Remote
-8.	Before moving on we want to check that the app commands are sent and received by the code. We did this by adding a direct connection between the mobile device and the RedBoard. Now we want to wire the HC-05 Bluetooth module on a unused part of the breadboard along with a 1kΩ-2kΩ voltage divider. Then connect the pins 2 and 3 for Rx and Tx. We then loaded the robot sketch made in previous labs and added the necessary code to receive and store data in variables. The schematic shown below shows the physical build for the Bluetooth. 
+8.	Before moving on we want to check that the app commands are sent and received by the code. We did this by adding a direct connection between the mobile device and the RedBoard. Now we want to wire the HC-05 Bluetooth module on an unused part of the breadboard along with a 1kΩ-2kΩ voltage divider. Then connect the pins 2 and 3 for Rx and Tx. We then loaded the robot sketch made in previous labs and added the necessary code to receive and store data in variables. The schematic shown below shows wiring for the build. Figure 1 above shows the Bluetooth module integrated into the circuit.  
 
 ![image](https://github.com/user-attachments/assets/d3a58c2f-da45-4768-b2a9-331c0e720c89)
 
